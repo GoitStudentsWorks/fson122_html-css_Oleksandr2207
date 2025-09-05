@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/coffee-joy/",
+    "build": "vite build --base=/fson122_html-css_Oleksandr2207/",
     "preview": "vite preview"
   },
   "devDependencies": {
